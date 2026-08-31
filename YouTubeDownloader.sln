@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{22ED51D1-E982-4EF0-B6D9-6941873897B8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9F949E96-F26E-4A4C-BDED-65403AA6AD2B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YouTubeDownloader", "src\YouTubeDownloader\YouTubeDownloader.csproj", "{9F743BC4-B11A-4092-9C4E-CF2289D56A7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YouTubeDownloader.ProcessProbe", "tests\YouTubeDownloader.ProcessProbe\YouTubeDownloader.ProcessProbe.csproj", "{5F140BA3-8676-491B-9349-98F01458B7DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YouTubeDownloader.Tests", "tests\YouTubeDownloader.Tests\YouTubeDownloader.Tests.csproj", "{60F8D893-7EA3-415E-8C0B-823FF94B1833}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F743BC4-B11A-4092-9C4E-CF2289D56A7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F743BC4-B11A-4092-9C4E-CF2289D56A7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F743BC4-B11A-4092-9C4E-CF2289D56A7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F743BC4-B11A-4092-9C4E-CF2289D56A7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F140BA3-8676-491B-9349-98F01458B7DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F140BA3-8676-491B-9349-98F01458B7DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F140BA3-8676-491B-9349-98F01458B7DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F140BA3-8676-491B-9349-98F01458B7DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60F8D893-7EA3-415E-8C0B-823FF94B1833}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60F8D893-7EA3-415E-8C0B-823FF94B1833}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60F8D893-7EA3-415E-8C0B-823FF94B1833}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60F8D893-7EA3-415E-8C0B-823FF94B1833}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9F743BC4-B11A-4092-9C4E-CF2289D56A7D} = {22ED51D1-E982-4EF0-B6D9-6941873897B8}
+		{5F140BA3-8676-491B-9349-98F01458B7DA} = {9F949E96-F26E-4A4C-BDED-65403AA6AD2B}
+		{60F8D893-7EA3-415E-8C0B-823FF94B1833} = {9F949E96-F26E-4A4C-BDED-65403AA6AD2B}
+	EndGlobalSection
+EndGlobal
